@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Trolley - First Time Guide</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0F5F5C; /* Green-Blue Background */
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .main-box {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(6px);
+            width: 70%;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .video-box {
+            width: 100%;
+            height: 300px;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.3);
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: 500;
+            color: white;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .btn-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn-custom {
+            padding: 12px 35px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .guide-btn {
+            background: #FFD93D;
+            color: #0F5F5C;
+        }
+
+        .guide-btn:hover {
+            background: #f1c62d;
+        }
+
+        .no-btn {
+            background: white;
+            color: #0F5F5C;
+        }
+
+        .no-btn:hover {
+            background: #dfeeee;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main-box">
+    
+    <div class="video-box">
+        (Video Preview Here)
+    </div>
+
+    <h2>First time using the new smart trolley?</h2>
+
+    <div class="btn-row">
+        <form method="GET" action="{% url 'guide_steps' %}">
+            <button class="btn-custom guide-btn">YES, GUIDE ME</button>
+        </form>
+
+        <form method="GET" action="{% url 'home' %}">
+            <button class="btn-custom no-btn">NO</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
